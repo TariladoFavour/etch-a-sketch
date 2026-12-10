@@ -1,0 +1,20 @@
+#container {
+    display: flex;
+    flex-wrap: wrap;
+    width: 960px;
+    margin: 0 auto;
+}
+
+.square {
+    width: 60px;
+    height: 60px;
+    border: 1px solid black;
+    box-sizing: border-box;
+}
+#popup {
+    width: 80px;
+    height: 40px;
+    background-color: black;
+    color: white;
+    cursor:grab;
+}
