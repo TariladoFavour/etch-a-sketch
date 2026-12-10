@@ -21,8 +21,8 @@ function createDivs(num) {
     for(let i = 0; i < num; i++){
        const card = document.createElement("div");
        card.classList.add("square");
-       card.style.width = `${960 / num}px`;
-         card.style.height = `${960 / num}px`;
+       card.style.width = `${100/ num}%`;
+         card.style.height = `${100 / num}%`;
 
         card.addEventListener("mouseenter", () => {
             card.classList.add("hovered");
